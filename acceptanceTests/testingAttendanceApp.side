@@ -1,0 +1,233 @@
+{
+  "id": "636975f1-e8f3-4a96-9de8-11580de1e39f",
+  "version": "2.0",
+  "name": "testingAttendanceApp",
+  "url": "http://localhost:8000",
+  "tests": [{
+    "id": "2b4afed4-fa5d-4f71-8c7f-74da8daaba69",
+    "name": "testAcceptence",
+    "commands": [{
+      "id": "f619bcbb-1df6-495d-9eb1-b107c60b7442",
+      "comment": "",
+      "command": "open",
+      "target": "/students",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c0a52224-95cc-4894-9df7-a32cad9e9137",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "976x1040",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b9fc93e2-023a-4bc3-befb-e53212fe75ee",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(1)",
+      "targets": [
+        ["css=tr:nth-child(1)", "css:finder"],
+        ["xpath=//tr", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "aad5594b-cbf1-46e3-a5e4-6e61fb9b46a3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.vsc-initialized",
+      "targets": [
+        ["css=.vsc-initialized", "css:finder"],
+        ["xpath=//body", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d43c2c50-9431-43e6-9f08-25eeddd0e2b3",
+      "comment": "",
+      "command": "click",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Student List')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a8d1067b-45d5-417d-8be8-15423f7c9cf6",
+      "comment": "",
+      "command": "click",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Student List')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0b9f9e28-fe61-4234-ac74-d8491e6142b4",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Student List')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9902d969-a9f4-4ac9-a016-fb2b9756af05",
+      "comment": "",
+      "command": "click",
+      "target": "css=h1",
+      "targets": [
+        ["css=h1", "css:finder"],
+        ["xpath=//h1", "xpath:position"],
+        ["xpath=//h1[contains(.,'Student List')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "f4ce52c2-704c-41dc-add8-cbaf65c80889",
+      "comment": "",
+      "command": "click",
+      "target": "css=.vsc-initialized",
+      "targets": [
+        ["css=.vsc-initialized", "css:finder"],
+        ["xpath=//body", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2395edb7-b97f-4b64-b801-b46c513b59c7",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(2) > td:nth-child(1)",
+      "targets": [
+        ["css=tr:nth-child(2) > td:nth-child(1)", "css:finder"],
+        ["xpath=//td", "xpath:position"],
+        ["xpath=//td[contains(.,'54330')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "9f4a1c2e-7654-4e85-9417-7b6a54a0bc20",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(2)",
+      "targets": [
+        ["css=tr:nth-child(2)", "css:finder"],
+        ["xpath=//tr[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "7bd8ab66-4f00-4784-a98f-27faa809da07",
+      "comment": "",
+      "command": "assertElementPresent",
+      "target": "css=tr:nth-child(2) > td:nth-child(4)",
+      "targets": [
+        ["css=tr:nth-child(2) > td:nth-child(4)", "css:finder"],
+        ["xpath=//td[4]", "xpath:position"],
+        ["xpath=//td[contains(.,'54330@etu.he2b.be')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "bf295d59-854f-4c40-9e16-25221952af8a",
+      "comment": "",
+      "command": "click",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9ee6f6a2-7807-4cbf-8e3c-c81adf448c24",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(3)",
+      "targets": [
+        ["css=tr:nth-child(3)", "css:finder"],
+        ["xpath=//tr[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "64202e84-6df9-40ec-806a-3f8d2c1d6c6b",
+      "comment": "",
+      "command": "click",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2ccbf190-822f-4b7f-867e-67470e00aa5c",
+      "comment": "",
+      "command": "click",
+      "target": "css=th:nth-child(4)",
+      "targets": [
+        ["css=th:nth-child(4)", "css:finder"],
+        ["xpath=//th[4]", "xpath:position"],
+        ["xpath=//th[contains(.,'Email')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b2ca1e35-8ab3-4bbc-9464-5dbef28fc237",
+      "comment": "",
+      "command": "click",
+      "target": "css=tbody",
+      "targets": [
+        ["css=tbody", "css:finder"],
+        ["xpath=//tbody", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5a5918bf-6b85-4505-8671-ff5770da024d",
+      "comment": "",
+      "command": "doubleClick",
+      "target": "css=tbody",
+      "targets": [
+        ["css=tbody", "css:finder"],
+        ["xpath=//tbody", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fdaf6922-0307-4e06-b039-d809ba324e8e",
+      "comment": "",
+      "command": "click",
+      "target": "css=table",
+      "targets": [
+        ["css=table", "css:finder"],
+        ["xpath=//table", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "83d6fce5-1ac5-46b6-9852-2b48eb1e8ff4",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(2) > td:nth-child(4)",
+      "targets": [
+        ["css=tr:nth-child(2) > td:nth-child(4)", "css:finder"],
+        ["xpath=//td[4]", "xpath:position"],
+        ["xpath=//td[contains(.,'54330@etu.he2b.be')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b1c03c95-f0a8-4f1c-8394-f6f504ab90d0",
+      "comment": "",
+      "command": "click",
+      "target": "css=html",
+      "targets": [
+        ["css=html", "css:finder"],
+        ["xpath=//html", "xpath:position"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "3160a863-1586-42f8-96d4-d1913cb79ba8",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["2b4afed4-fa5d-4f71-8c7f-74da8daaba69"]
+  }],
+  "urls": ["http://localhost:8000/"],
+  "plugins": []
+}

@@ -1,0 +1,89 @@
+stages:
+  - test
+  - sonarcloud
+  - deploy
+
+image: php:8.1
+
+services:
+  - mysql:5.7
+
+variables:
+  MYSQL_DATABASE: laravel
+  MYSQL_ROOT_PASSWORD: secret
+  DB_HOST: mysql
+  DB_DATABASE: laravel
+  DB_USERNAME: root
+  DB_PASSWORD: secret
+  APP_KEY: base64:rtu/mKn1IC7K11T9FEETOM6mVjGzf3eUEPIebrwAIKI=
+  APP_ENV: testing
+  SONAR_USER_HOME: "${CI_PROJECT_DIR}/.sonar" # Cache location
+  GIT_DEPTH: "0" # Full Git history for analysis
+
+
+before_script:
+  - apt-get update -yqq
+  - apt-get install -yqq git unzip libzip-dev
+  - docker-php-ext-install zip pdo_mysql
+  - curl -sS https://getcomposer.org/installer | php
+  - php composer.phar install --prefer-dist --no-ansi --no-interaction --no-progress --no-scripts
+  - cp .env.example .env
+  - php artisan key:generate
+  - php artisan config:cache
+  - php artisan migrate
+  - mkdir -p ~/.ssh
+  - echo "$SSH_KNOWN_HOSTS" >> ~/.ssh/known_hosts
+  - chmod 644 ~/.ssh/known_hosts
+
+test:
+  stage: test
+  tags:
+    - laravel
+    - sonarqube
+    - php
+    - docker
+  script:
+    - php artisan test
+  only:
+    - main
+
+
+
+sonarcloud-check:
+  stage: sonarcloud
+  tags:
+    - laravel
+    - sonarqube
+    - php
+    - docker
+  image:
+    name: sonarsource/sonar-scanner-cli:latest
+    entrypoint: [""]
+  before_script: []  # Overrides the global before_script for this job
+  cache:
+    key: "${CI_JOB_NAME}-new"
+    paths:
+      - .sonar/cache
+  script:
+    - sonar-scanner -Dsonar.qualitygate.wait=true
+  rules:
+    - if: $CI_COMMIT_REF_NAME == 'main' || $CI_PIPELINE_SOURCE == 'merge_request_event'
+  allow_failure: false # Pipeline will fail if Quality Gate fails
+
+
+
+
+
+
+deploy:
+  stage: deploy
+  tags:
+    - laravel
+    - sonarqube
+    - php
+    - docker
+  script:
+    - chmod 600 $SSH_PRIVATE_KEY
+    - ssh -i $SSH_PRIVATE_KEY alwaysdatapro@ssh-alwaysdatapro.alwaysdata.net "cd /home/alwaysdatapro/www/prjg5_theory_devops_dockerization && git pull"
+  only:
+    - main

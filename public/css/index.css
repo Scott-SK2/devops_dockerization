@@ -1,0 +1,57 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #f5f5f5;
+    background-color: #282c34;
+}
+
+header {
+    background-color: #343a40;
+    color: #f5f5f5;
+}
+
+header nav a {
+    color: #f5f5f5;
+    margin-right: 10px;
+    padding: 0px 15px;
+    border-radius: 5px;
+    background-color: #4CAF50;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background-color: #343a40;
+    color: #f5f5f5;
+    padding: 20px;
+    text-align: center;
+}
+
+button,
+a {
+    /* background-color: #4CAF50; */
+    background-color: #FF0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+
+button:hover,
+a:hover {
+    background-color: #45a049;
+}
+
+.site-title {
+    text-align: center;
+    color: #f5f5f5;
+    font-size: 24px;
+    margin: 0;
+    padding: 20px 0;
+}
+
+header {
+    background-color: #343a40;
+}
